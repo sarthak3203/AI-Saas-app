@@ -2,9 +2,9 @@ import express from 'express';
 import cors from 'cors';
 import 'dotenv/config';
 import { clerkMiddleware, requireAuth } from '@clerk/express'
-import aiRouter from './Routes/aiRoutes.js';
+import aiRouter from './routes/aiRoutes.js';
 import connectCloudinary from './configs/coudinary.js';
-import userRouter from './Routes/userRoutes.js';
+import userRouter from './routes/userRoutes.js';
 
 const app = express();
 

@@ -4,8 +4,8 @@ import {
   getPublishedCreations,
   getUserCreations,
   toggleLikeCreation,
-} from "../Controllers/userController.js";
-import { auth } from "../Middlewares/Auth.js";
+} from "../controllers/userController.js";
+import { auth } from "../middlewares/auth.js";
 
 const userRouter = express.Router();
 

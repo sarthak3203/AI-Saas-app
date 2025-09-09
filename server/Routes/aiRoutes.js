@@ -1,5 +1,5 @@
 import express from "express";
-import { auth } from "../Middlewares/Auth.js";
+import { auth } from "../middlewares/auth.js";
 import {
   generateArticle,
   generateBlogTitle,
@@ -7,7 +7,7 @@ import {
   removeImageBackground,
   removeImageObject,
   reviewResume,
-} from "../Controllers/AiControllers.js";
+} from "../controllers/aiController.js";
 import { upload } from "../configs/multer.js";
 
 const aiRouter = express.Router();
